@@ -2,6 +2,33 @@
 
 ---
 
+# AI×分析团队转型 · 2026-11-24
+
+## 深挖
+
+1. **Sigma 可溯源答数**（11/22）：数字可悬停看表、过滤、算式与血缘，治理 metric 单独标注。无溯源聊天取数会让复核反超省人力。对外数字须能点 lineage 再扩自助问数。https://www.sigmacomputing.com/blog/sigma-assistant-traceable-answers
+
+2. **Oracle 对话建集**（11/23）：OAC MCP 用自然语言选表列、join、过滤并落目录，权限不变。重复切片建集可改 Agent 起草+分析验收。挑两场景试点抽检。https://blogs.oracle.com/analytics/create-oracle-analytics-datasets-through-conversation-with-mcp
+
+3. **Omni 双轨上下文**（11/23）：语义层管指标，context file 管 OKR、图表规范与 agents.md；连接器接 Gong/Notion。同步治理指标与 Wiki 型知识。列 context file 标 Required/Contextual。https://omni.co/blog/introducing-new-connectors-and-context-files
+
+4. **Spark 4.0 Agent 管线**（11/20）：GCS Spark 4.0 GA，Data Agent Kit 经 MCP 在 IDE 提交/排障，共享 Knowledge Catalog 血缘。挑一条汇总管线纳入 Agent 诊断 SOP。https://cloud.google.com/blog/products/data-analytics/whats-new-in-managed-service-for-apache-spark-4-0
+
+## 趋势
+
+- 问数栈并列推「答案可追溯」与「语义层+自由文本上下文」，质控从审稿转向验链路。
+
+## 可带回团队的问题
+
+- 自助问数是否强制可点到 SQL/指标定义？
+- OKR 与口径说明放 Wiki 还是 context file？
+
+## 下期观察
+
+- OAC dataset MCP 多目录审批实践。
+
+---
+
 # AI×分析团队转型 · 2026-09-18
 
 ## 深挖
