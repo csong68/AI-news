@@ -2,6 +2,62 @@
 
 ---
 
+# AI×分析团队转型 · 2026-11-27
+
+## 深挖
+
+1. **答数证据链**（11/24）：执行绑 SQL/query ID，存指标版、权限与指纹，按辩护期归档。KPI 定证据包并红队错 join。https://www.techtarget.com/news/how-to-trace-ai-analytics-answers-back-to-the-data-and-sql/875652/
+
+2. **AI 辅助迁仓**（11/23）：Sinch 用 skill 批量转 1200+ dbt，人审并发与精度。迁仓= SOP+评测+PR 门禁。https://cloud.google.com/blog/products/data-analytics/how-sinch-migrated-from-snowflake-to-bigquery-to-power-ai
+
+3. **对话反哺 dbt**（11/18）：万人问数聚类歧义，Hex→CLI 开 dbt PR；eval 查路径可重复。周度排 context 工单。https://hex.tech/blog/how-underdog-powers-conversational-analytics-with-dbt-and-hex/
+
+4. **业务教 raw 口径**（11/16）：高敏建模，余下 raw+Skills 业务纠偏。列可 raw 域与主责人。https://www.databricks.com/blog/clean-data-was-never-enough-how-ifs-copperleaf-taught-ai-its-business-databricks-genie-one-0
+
+5. **数据 Agent 环路**（11/16）：intent→spec→plan 入库，CI 限权止于 prod。用 PR 评论写 CLAUDE.md。https://www.getorchestra.io/blog/ai-native-sdlc-playbook-for-data-engineers
+
+## 趋势
+
+- 问数流量反向驱动语义层与文档迭代。
+
+## 可带回团队的问题
+
+- 战略答数留存期是否对齐审计？
+- 歧义问法能否自动变 dbt PR？
+
+## 下期观察
+
+- Hex「争议知识」如何进审批。
+
+---
+
+# AI×分析团队转型 · 2026-11-24
+
+## 深挖
+
+1. **Sigma 可溯源答数**（11/22）：数字可悬停看表、过滤、算式与血缘，治理 metric 单独标注。无溯源聊天取数会让复核反超省人力。对外数字须能点 lineage 再扩自助问数。https://www.sigmacomputing.com/blog/sigma-assistant-traceable-answers
+
+2. **Oracle 对话建集**（11/23）：OAC MCP 用自然语言选表列、join、过滤并落目录，权限不变。重复切片建集可改 Agent 起草+分析验收。挑两场景试点抽检。https://blogs.oracle.com/analytics/create-oracle-analytics-datasets-through-conversation-with-mcp
+
+3. **Omni 双轨上下文**（11/23）：语义层管指标，context file 管 OKR、图表规范与 agents.md；连接器接 Gong/Notion。同步治理指标与 Wiki 型知识。列 context file 标 Required/Contextual。https://omni.co/blog/introducing-new-connectors-and-context-files
+
+4. **Spark 4.0 Agent 管线**（11/20）：GCS Spark 4.0 GA，Data Agent Kit 经 MCP 在 IDE 提交/排障，共享 Knowledge Catalog 血缘。挑一条汇总管线纳入 Agent 诊断 SOP。https://cloud.google.com/blog/products/data-analytics/whats-new-in-managed-service-for-apache-spark-4-0
+
+## 趋势
+
+- 问数栈并列推「答案可追溯」与「语义层+自由文本上下文」，质控从审稿转向验链路。
+
+## 可带回团队的问题
+
+- 自助问数是否强制可点到 SQL/指标定义？
+- OKR 与口径说明放 Wiki 还是 context file？
+
+## 下期观察
+
+- OAC dataset MCP 多目录审批实践。
+
+---
+
 # AI×分析团队转型 · 2026-09-18
 
 ## 深挖
