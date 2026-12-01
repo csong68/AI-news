@@ -2,6 +2,36 @@
 
 ---
 
+# AI×分析团队转型 · 2026-12-01
+
+## 深挖
+
+1. **Sigma 治理式放量**（11/29）：员工常把数据贴进私人 GenAI，症结是缺「更省事的官方入口」。应在仓内 BI 开 AI、按角色授权、只指向认证语义，分团队试点并跟踪 token 与省下的取数工单。https://www.sigmacomputing.com/blog/ai-adoption-in-business-intelligence
+
+2. **人机协作管理**（11/28）：数字同事进流程后，只看人头产出会误判转型。应用首遍准确率、人工纠偏率与释出产能刻画「人+Agent」交付，并为每条链路指定人类 outcome owner。https://accredian.com/blog/leading-teams-in-the-age-of-ai-co-workers-a-new-approach-to-leadership
+
+3. **治理委职责**（11/27）：委员会不审每张看板，而是定数据归属、AI 用例风险分层与升级路径，让分析团队有章可循。可借公开章程模板把「谁批准哪类问数/Agent」写实。https://industrytitans.net/what-a-data-and-ai-governance-committee-should-decide/
+
+4. **问数内置时序**（11/24）：BigQuery 对话分析支持 `ML.TREND` 等函数 GA，可在受治理问数里直接做趋势/季节性，少一轮导出建模。选一条经营周报用「认证指标+自然语言」试交付。https://cloud.google.com/bigquery/docs/release-notes
+
+5. **会话日志入仓**（11/17）：Conversational Analytics 对话日志 GA，问答可落到自管 BigQuery 表，与不含原文的运维遥测分开。分析负责人应定义留存字段、查阅权限与复盘节奏。https://cloud.google.com/gemini/docs/conversational-analytics-api/release-notes
+
+## 趋势
+
+- 主流路径是「BI/仓内 AI」争取比 Shadow AI 更省事，而非单独采购聊天框。
+- 效能指标从个人交付转向人机混合链路，负责人需同时具备流程设计与治理话术。
+
+## 可带回团队的问题
+
+- 官方问数入口上线后，能否用两周数据对比外泄类工单与影子 token 花费？
+- 会话日志与 SQL 证据链分层后，内审要的是哪一层——transcript、编译 SQL 还是仓审计？
+
+## 下期观察
+
+- 各云仓 AI 用量视图与 BI 侧 token 仪表盘能否合并进分析团队月度经营回顾。
+
+---
+
 # AI×分析团队转型 · 2026-09-18
 
 ## 深挖
