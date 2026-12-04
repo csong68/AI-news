@@ -2,6 +2,35 @@
 
 ---
 
+# AI×分析团队转型 · 2026-12-04
+
+## 深挖
+
+1. **受治理 AI 建板**（12/1）：强制 semantic view、分步验收与遥测，小时级保血缘。试点源白名单+写保护。https://www.sigmacomputing.com/customers/babylist-claude-code-workbooks-as-code
+
+2. **合规环**（11/12）：required/skip 双套件测步骤合规，回归护栏小步改 prompt。先建规则评测集。https://medium.com/pinterest-engineering/how-pinterest-improved-analytics-agent-compliance-with-loop-engineering-d3c52d0abaa2
+
+3. **可观测入仓**（11/13）：轨迹落 BQ，指标/对话分层，盯 token。问数接入日志。https://cloud.google.com/blog/products/data-analytics/enterprise-ai-agent-observability-with-bigquery-and-looker
+
+4. **模式库**（10/20）：Meta 参数化 primitive，Agent 调确定性 CLI。Top5重复SQL可否库化。https://medium.com/@AnalyticsAtMeta/scaling-ai-native-analytics-patterns-at-meta-b29162cb46bf
+
+5. **上下文审批**（11/4）：Catalog 自学习补缺口，Studio 审批 enrichment 可回滚。指定 context owner。https://cloud.google.com/blog/products/databases/whats-new-across-googles-agentic-data-cloud
+
+## 趋势
+
+- 交付从自由 SQL 转向模式库+确定性 API，要可评测可回滚。
+
+## 可带回团队的问题
+
+- 差错是搜不全还是步骤不合规？
+- semantic/模板谁认证？
+
+## 下期观察
+
+- Catalog grounding 准确率、token 实测。
+
+---
+
 # AI×分析团队转型 · 2026-09-18
 
 ## 深挖
