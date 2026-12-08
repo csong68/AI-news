@@ -2,6 +2,29 @@
 
 ---
 
+# AI×分析团队转型 · 2026-12-08
+
+## 深挖
+
+1. **Agent 主读者**（12/7）：Careem 以 Agent 与人并列读仓；未校验文档与歧义列会自信错数。动作：三核心指标一义一表+文档对生产校验。https://engineering.careem.com/tech/posts/how-careem-designed-and-rebuilt-its-data-warehouse-when-ai-agents-became-the-main-users
+
+2. **可组合指标**（12/3）：Databricks 关系约束+查询时 join，组合域级 metric view 保度量正确。动作：两域试点 UC relationship constraints。https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents
+
+3. **问数 Agent CI/CD**（12/7）：BigQuery Agent 配置导出 JSON 入 Git，Cloud Build 跨环境晋升。动作：试点 Agent 与语义变更同 PR。https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents
+
+4. **定性结构化**（12/1）：`AI.AGG` GA 用 `output_schema` 把反馈聚成可 join 字段。动作：一类主题抽取改 SQL 流水线。https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai
+
+## 趋势
+
+- 交付重心从仪表盘转向治理模型与问数配置的版本化。
+
+## 可带回团队的问题
+
+- 口述口径在 Agent 链会静默错在哪？
+- 问数 Agent 能否像 dbt 一样晋升回滚？
+
+---
+
 # AI×分析团队转型 · 2026-09-18
 
 ## 深挖
