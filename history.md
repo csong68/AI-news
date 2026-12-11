@@ -2,6 +2,30 @@
 
 ---
 
+# AI×分析团队转型 · 2026-12-11
+
+## 深挖
+
+1. **HITL 工具分级**（12/9）：按可逆性、影响面、歧义信号与责任人给每个 Agent 工具定自治或审批；别用自评置信当闸。列出读/写/外发动作及审批人。https://www.sigmacomputing.com/blog/human-in-the-loop-ai-agents
+
+2. **多 Agent 编排**（12/9）：缺共享指标与请求用户凭据时，编排多 Agent 易同一问题三套数。单 Agent 稳后再拆域 specialist，并用固定问法对齐认证看板。https://www.sigmacomputing.com/blog/multi-agent-orchestration
+
+3. **治理即运行**（12/10）：Agent 解释歧义指令时，管理与治理不能拆线，限额/审批/停机须嵌运行时。把三条停机阈值写进平台配置。https://www.dataiku.com/blog/clean-lines-agent-management-governance
+
+4. **自服务转型**（12/1）：cellcentric 迁 AI/BI 后数据团队从复刻报表转向带教，周活近翻倍。设「社区种子用户+治理数据产品草稿」机制。https://www.databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi
+
+## 趋势
+
+- 工具级审批与 run ID 全链路日志成分析 Agent 上线标配。
+- 团队效能指标从工单周转转向域 Agent 策展与评测。
+
+## 可带回团队的问题
+
+- 定时/ API 触发无法弹审批时，写回如何单独过闸？
+- 固定问法集谁维护、何时与看板对账？
+
+---
+
 # AI×分析团队转型 · 2026-09-18
 
 ## 深挖
