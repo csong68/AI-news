@@ -2,6 +2,34 @@
 
 ---
 
+# AI×分析团队转型 · 2026-12-15
+
+## 深挖
+
+1. **FedEx 配置化**（12/15）：元数据/环境模板流水线部署，Catalog 统一发现与列级权限。KPI 表描述分级进元数据 PR。https://www.databricks.com/blog/how-fedex-built-scalable-enterprise-grade-data-platform-it-automation-and-databricks-unity
+
+2. **Looker MCP**（12/12）：Toolbox 承载认证与查询，问数继承 Looker 语义层权限。选一 Explore 作问数入口试点。https://cloud.google.com/blog/products/business-intelligence/connecting-looker-to-gemini-enterprise-with-mcp-toolbox-and-adk
+
+3. **VMO2 契约**（12/9）：YAML 定 schema/SLO，GitOps+Dataplex 强制质量。供 Agent 的表先挂契约。https://cloud.google.com/blog/products/data-analytics/vmo2-uses-data-contracts-to-build-scalable-ai-and-data-products
+
+4. **Vertex 工具治理**（12/18）：API Registry 策展 MCP 与 BQ 工具；ADK 支持审批暂停后续跑。建工具白名单并标写回暂停点。https://cloud.google.com/blog/products/ai-machine-learning/new-enhanced-tool-governance-in-vertex-ai-agent-builder
+
+## 趋势
+
+- 组织级 tool registry 替代逐 Agent 造连接器。
+- data contract 锚定联邦架构下 AI 输入可信度。
+
+## 可带回团队的问题
+
+- MCP+语义层下，口径争议谁终审？
+- 元数据即代码能否先覆盖 TOP20 KPI 表？
+
+## 下期观察
+
+- Agent Engine 记忆计费（1/28）对问数成本影响。
+
+---
+
 # AI×分析团队转型 · 2026-09-18
 
 ## 深挖
