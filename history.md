@@ -2,6 +2,36 @@
 
 ---
 
+# AI×分析团队转型 · 2026-12-18
+
+## 深挖
+
+1. **Unity Ontology**（12/16）：多 harness 下口径分散成新孤岛；与 Unity Catalog 同权，草稿队列把域专家审阅写进主流程。动作：两歧义指标试点「反馈→草稿发布」。https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai
+
+2. **Bloomberg CeGA**：错因常在未登记的表用法；缺口 Agent 从失败反写 Knowledge Catalog，MVP SQL 准确率升约 63%。动作：高误用表补 usage note 并设补录 Owner。https://cloud.google.com/transform/what-makes-an-ai-agent-trustworthy-data-cloud
+
+3. **Traackr**（12/11）：应用、API、MCP 与内部 Agent 共用语义；按域 Genie 配独立 golden set。动作：核对三条对外出口是否同源后再扩问数。https://www.databricks.com/blog/how-traackr-built-ai-native-creator-marketing-databricks
+
+4. **Context Engine**（12/10）：行业包带基准问、期望答案与低置信人工确认。动作：复制为内部问数上线闸门。https://www.databricks.com/blog/genie-for-financial-services
+
+5. **Looker 插件**（12/10）：Antigravity OAuth 连托管 Looker MCP，dev 改 LookML 仍继承个人权限。动作：Agent 改模型须等同人工 PR 审。https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin
+
+## 趋势
+
+- 业务上下文从 Agent 外挂收拢为目录内统一本体。
+- IDE 插件把受治理语义层接到编码 Agent 默认工作流。
+
+## 可带回团队的问题
+
+- 口径修复写入 Ontology 还是分散记忆？审阅 SLA 谁负责？
+- 问数失败日志是否自动开知识缺口工单？
+
+## 下期观察
+
+- Ontology Manager 引用率与健康指标能否纳入团队 KPI。
+
+---
+
 # AI×分析团队转型 · 2026-09-18
 
 ## 深挖
